@@ -1,0 +1,6 @@
+{
+  "name": "AI Final Year Project Selector",
+  "description": "An intelligent NLP and TF-IDF content-based recommendation system that matches college students with final-year academic projects based on skills, interests, domains, and career goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
